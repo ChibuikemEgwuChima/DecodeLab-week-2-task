@@ -14,7 +14,6 @@ The layout adapts across breakpoints using **CSS media queries** and a consisten
 - `index.html` — page structure
 - `styles.css` — styling + responsive behavior (media queries)
 - `README.md` — documentation
-- `TODO.md` — task checklist
 
 ## Responsive Breakpoints
 - **Mobile (default)**: stacked layout (single column)
